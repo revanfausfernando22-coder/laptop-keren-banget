@@ -1,0 +1,210 @@
+/* Reset CSS dasar untuk memastikan tampilan konsisten di berbagai browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ini penting agar padding dan border tidak menambah lebar/tinggi elemen */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Mengatur jenis font */
+    line-height: 1.6; /* Mengatur jarak antar baris */
+    color: #333; /* Warna teks utama */
+    background-color: #f4f4f4; /* Warna latar belakang halaman */
+    margin: 20px; /* Jarak dari tepi browser */
+}
+
+header {
+    background-color: #0056b3; /* Warna biru gelap */
+    color: #fff; /* Warna teks putih */
+    padding: 1em 0; /* Padding atas-bawah dan kiri-kanan */
+    text-align: center; /* Teks di tengah */
+    border-radius: 8px; /* Sudut sedikit membulat */
+    margin-bottom: 20px; /* Jarak bawah header */
+}
+
+header h1 {
+    margin-bottom: 0.5em; /* Jarak bawah judul */
+}
+
+nav ul {
+    list-style: none; /* Menghilangkan bullet point dari daftar */
+}
+
+nav ul li {
+    display: inline; /* Membuat item menu sejajar */
+    margin: 0 15px; /* Jarak antar item menu */
+}
+
+nav a {
+    color: #fff; /* Warna tautan putih */
+    text-decoration: none; /* Menghilangkan garis bawah tautan */
+    font-weight: bold; /* Teks tebal */
+}
+
+nav a:hover {
+    text-decoration: underline; /* Garis bawah muncul saat kursor di atas tautan */
+}
+
+main {
+    max-width: 800px; /* Lebar maksimal konten */
+    margin: 0 auto; /* Menengahkan konten */
+    background-color: #fff; /* Latar belakang konten putih */
+    padding: 20px; /* Padding di dalam konten */
+    border-radius: 8px; /* Sudut membulat */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efek bayangan ringan */
+}
+
+section {
+    margin-bottom: 30px; /* Jarak antar setiap bagian (section) */
+    padding-bottom: 20px; /* Padding bawah setiap section */
+    border-bottom: 1px solid #eee; /* Garis tipis di bawah setiap section */
+}
+
+section:last-child {
+    border-bottom: none; /* Menghilangkan garis di section terakhir */
+}
+
+h2 {
+    color: #0056b3; /* Warna biru gelap untuk judul H2 */
+    margin-bottom: 15px; /* Jarak bawah judul H2 */
+    border-bottom: 2px solid #007bff; /* Garis bawah biru */
+    padding-bottom: 5px; /* Padding agar garis tidak terlalu mepet teks */
+}
+
+.post {
+    background-color: #f9f9f9; /* Latar belakang untuk setiap artikel */
+    border: 1px solid #ddd; /* Garis pinggir artikel */
+    padding: 15px; /* Padding di dalam artikel */
+    margin-bottom: 20px; /* Jarak antar artikel */
+    border-radius: 5px; /* Sudut artikel membulat */
+}
+
+.post h3 {
+    color: #004085; /* Warna judul artikel */
+    margin-bottom: 10px;
+}
+
+.post .meta-info {
+    font-size: 0.9em; /* Ukuran font lebih kecil */
+    color: #777; /* Warna abu-abu */
+    margin-bottom: 10px;
+}
+
+.post p {
+    margin-bottom: 10px;
+}
+
+.read-more {
+    display: inline-block; /* Agar bisa diberi padding */
+    background-color: #007bff; /* Warna biru untuk tombol "Baca Selengkapnya" */
+    color: #fff; /* Teks putih */
+    padding: 8px 15px; /* Padding tombol */
+    text-decoration: none; /* Hilangkan garis bawah */
+    border-radius: 5px; /* Sudut tombol membulat */
+    transition: background-color 0.3s ease; /* Efek transisi saat hover */
+}
+
+.read-more:hover {
+    background-color: #0056b3; /* Warna biru lebih gelap saat hover */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #333; /* Latar belakang footer gelap */
+    color: #fff; /* Teks putih */
+    border-radius: 8px; /* Sudut membulat */
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Styling untuk daftar kontak */
+#kontak ul {
+    list-style: none; /* Hilangkan bullet */
+    margin-left: 0;
+    padding-left: 0;
+}
+
+#kontak li {
+    margin-bottom: 5px;
+}
+
+#kontak a {
+    color: #007bff; /* Warna biru untuk tautan kontak */
+    text-decoration: none;
+}
+
+#kontak a:hover {
+    text-decoration: underline;
+}
+/* ========================================================= */
+/* BAGIAN RESPONSIVITAS (MEDIA QUERIES) */
+/* Style ini hanya akan diterapkan jika lebar layar maksimal 600px (layar HP) */
+/* ========================================================= */
+@media (max-width: 600px) {
+
+    /* 1. Atur lebar konten utama agar penuh */
+    main {
+        max-width: 100%; /* Lebar konten menjadi 100% dari layar */
+        margin: 10px;    /* Memberi jarak 10px dari tepi layar HP */
+        padding: 10px;
+        box-shadow: none; /* Menghilangkan bayangan agar lebih rapi di HP */
+    }
+    
+    /* 2. Mengubah Navigasi (Menu) dari Horizontal ke Vertikal */
+    nav ul li {
+        display: block;  /* Membuat setiap item menu berada di baris baru (vertikal) */
+        margin: 5px 0;   /* Memberi sedikit jarak atas dan bawah antar menu */
+    }
+    
+    /* 3. Menyesuaikan padding header agar tidak terlalu besar */
+    header {
+        padding: 1em 5px; 
+    }
+
+    /* 4. Menyesuaikan margin body */
+    body {
+        margin: 0; /* Hilangkan margin di body agar konten memenuhi layar */
+    }
+
+    /* 5. Mengatur font size agar tidak terlalu kecil */
+    h1 {
+        font-size: 1.8em; /* Sedikit memperkecil font H1 */
+    }
+    
+    /* 6. Mengatur gambar profil agar di tengah di HP */
+    .gambar-profil {
+        margin: 0 auto 15px auto; /* Membuat gambar profil di tengah */
+    }
+}
+/* Style untuk Daftar Isi di Halaman Artikel */
+.daftar-isi {
+    border: 1px solid #ddd; /* Garis pinggir tipis */
+    background-color: #f0f8ff; /* Latar belakang biru muda */
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+.daftar-isi p {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #0056b3;
+}
+
+.daftar-isi ul {
+    list-style: none; /* Hilangkan bullet point */
+    padding-left: 0;
+}
+
+.daftar-isi li {
+    margin-bottom: 5px;
+}
